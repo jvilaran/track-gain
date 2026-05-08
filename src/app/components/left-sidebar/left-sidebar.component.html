@@ -1,0 +1,27 @@
+<ion-menu contentId="main-content" menuId="main-menu" type="overlay">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>Left Sidebar</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-content>
+    <ion-list>
+      <ion-menu-toggle autoHide="true">
+        <ion-item button routerLink="/main" routerDirection="root">
+          <ion-label>Main</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+      <ion-menu-toggle autoHide="true">
+        <ion-item button routerLink="/exercise-types" routerDirection="root">
+          <ion-label>Exercise Types</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+      <ion-menu-toggle autoHide="true">
+        <ion-item button routerLink="/exercises" routerDirection="root">
+          <ion-label>Exercises</ion-label>
+        </ion-item>
+      </ion-menu-toggle>
+    </ion-list>
+  </ion-content>
+</ion-menu>
